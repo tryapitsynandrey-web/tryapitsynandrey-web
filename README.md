@@ -12,12 +12,12 @@ I build analytics projects in SQL and Python: metric models, data-quality checks
 
 | Project | What it is | Stack |
 |---|---|---|
+| [llm-eval-calibration-lab](https://github.com/tryapitsynandrey-web/llm-eval-calibration-lab) | EvalLens: how far an LLM judge can be trusted. GPT-4 MT-Bench verdicts against human experts, with chance-corrected agreement, a human-human reference and order effects. [Live report](https://tryapitsynandrey-web.github.io/llm-eval-calibration-lab/) | Python, Polars, Pydantic |
+| [trust-safety-review-queue](https://github.com/tryapitsynandrey-web/trust-safety-review-queue) | TriageDesk: a content moderation review queue. Policy as code, triage, SLAs, reviewer QA and subgroup false-positive analysis on Civil Comments. [Live report](https://tryapitsynandrey-web.github.io/trust-safety-review-queue/) | Python, DuckDB, scikit-learn |
+| [hospitality-capacity-planner](https://github.com/tryapitsynandrey-web/hospitality-capacity-planner) | ShiftWise: hotel occupancy, cancellations and spa staffing scenarios. Real hotel bookings plus a seeded synthetic spa, SQL KPIs, data-quality reconciliation and Erlang C. [Live report](https://tryapitsynandrey-web.github.io/hospitality-capacity-planner/) | DuckDB, SQL, Python |
 | [ecommerce-behavior-analytics-duckdb](https://github.com/tryapitsynandrey-web/ecommerce-behavior-analytics-duckdb) | E-commerce behaviour analytics: 14 SQL metric models (revenue, retention, funnels, cohorts), data validation, 34 tests, CI and a Streamlit dashboard | DuckDB, SQL, Python, Streamlit |
 | [ProductPulse](https://github.com/tryapitsynandrey-web/ProductPulse) | SaaS analytics decision engine: governed KPIs, churn risk, revenue leakage and explainable recommendations | Python, pandas |
 | [olist-ecommerce-analytics-pipeline](https://github.com/tryapitsynandrey-web/olist-ecommerce-analytics-pipeline) | End-to-end pipeline on the public Olist dataset: star schema, SQL quality tests, Streamlit dashboard | PostgreSQL, SQL, Python, Docker |
-| [sentinelflow-business-observability-engine](https://github.com/tryapitsynandrey-web/sentinelflow-business-observability-engine) | Business observability engine: async checks, retries and circuit breakers, Prometheus metrics, alerting | Python, asyncio, Prometheus |
-| [applied-business-statistics-python](https://github.com/tryapitsynandrey-web/applied-business-statistics-python) | Business statistics: probability distributions, hypothesis testing, decision metrics | Python, SciPy, Jupyter |
-| [PulseStream](https://github.com/tryapitsynandrey-web/PulseStream) | Event-driven analytics backend with integration tests and load tests | Java 21, Spring Boot, Kafka, PostgreSQL, Testcontainers |
 
 ## What I work with
 
